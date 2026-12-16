@@ -1,0 +1,18 @@
+# Parent Care Companion - everything in one place:   pip install -r requirements.txt
+streamlit>=1.40        # frontend (needs st.fragment run_every, st.audio_input)
+pandas>=2.0
+altair>=5.0
+pillow                 # icons
+apscheduler>=3.10      # Member 4: reminders / check-ins / follow-ups
+python-dotenv          # reads .env
+requests
+groq>=0.11.0           # Member 3 (Urdu AI) + Member 4 (Whisper voice-to-text)
+gTTS                   # text-to-speech
+fastapi                # only for the optional WhatsApp webhook
+uvicorn                # only for the optional WhatsApp webhook
+httpx                  # tests
+pytest                 # tests
+
+scikit-learn          # ML Insights: risk model, mood classifier, anomaly detection
+joblib
+numpy

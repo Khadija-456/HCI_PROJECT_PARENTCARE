@@ -1,0 +1,222 @@
+{
+ "risk": {
+  "best_model": "Logistic Regression",
+  "comparison": [
+   {
+    "model": "Logistic Regression",
+    "cv_auc": 0.759,
+    "test_auc": 0.861,
+    "test_f1": 0.79,
+    "brier": 0.153
+   },
+   {
+    "model": "Random Forest",
+    "cv_auc": 0.712,
+    "test_auc": 0.826,
+    "test_f1": 0.779,
+    "brier": 0.171
+   },
+   {
+    "model": "Gradient Boosting",
+    "cv_auc": 0.678,
+    "test_auc": 0.835,
+    "test_f1": 0.782,
+    "brier": 0.166
+   }
+  ],
+  "n_rows": 720,
+  "n_train": 576,
+  "n_test": 144,
+  "miss_rate": 0.467,
+  "accuracy": 0.771,
+  "precision": 0.765,
+  "recall": 0.816,
+  "f1": 0.79,
+  "auc": 0.861,
+  "confusion": [
+   [
+    49,
+    19
+   ],
+   [
+    14,
+    62
+   ]
+  ],
+  "roc": {
+   "fpr": [
+    0.0,
+    0.0,
+    0.0147,
+    0.0294,
+    0.0441,
+    0.0882,
+    0.1029,
+    0.1324,
+    0.1471,
+    0.2206,
+    0.25,
+    0.2794,
+    0.2941,
+    0.3088,
+    0.3676,
+    0.3824,
+    0.4853,
+    0.6029,
+    0.6471,
+    0.6912,
+    0.7353,
+    0.75,
+    0.9118
+   ],
+   "tpr": [
+    0.0,
+    0.1447,
+    0.3947,
+    0.4605,
+    0.6711,
+    0.6842,
+    0.7105,
+    0.7237,
+    0.75,
+    0.7632,
+    0.8026,
+    0.8158,
+    0.8421,
+    0.8553,
+    0.8684,
+    0.8816,
+    0.9211,
+    0.9342,
+    0.9474,
+    0.9605,
+    0.9737,
+    0.9868,
+    1.0
+   ]
+  },
+  "importance": [
+   {
+    "feature": "taken_rate_3d",
+    "label": "Adherence, last 3 days",
+    "importance": 0.1342
+   },
+   {
+    "feature": "prev_dose_taken",
+    "label": "Took previous dose",
+    "importance": 0.0551
+   },
+   {
+    "feature": "reminders_sent",
+    "label": "Reminders sent for this dose",
+    "importance": 0.0312
+   },
+   {
+    "feature": "is_weekend",
+    "label": "Weekend",
+    "importance": 0.0255
+   },
+   {
+    "feature": "mood_prev_day",
+    "label": "Yesterday's mood score",
+    "importance": 0.0214
+   },
+   {
+    "feature": "avg_delay_3d",
+    "label": "Avg reply delay, last 3 days (min)",
+    "importance": -0.0001
+   },
+   {
+    "feature": "hour",
+    "label": "Time of day",
+    "importance": -0.0002
+   },
+   {
+    "feature": "med_slot",
+    "label": "Which medicine slot",
+    "importance": -0.0002
+   },
+   {
+    "feature": "dow",
+    "label": "Day of week",
+    "importance": -0.001
+   }
+  ],
+  "baseline": {
+   "feature_medians": {
+    "hour": 14.0,
+    "dow": 3.0,
+    "is_weekend": 0.0,
+    "med_slot": 1.0,
+    "prev_dose_taken": 1.0,
+    "taken_rate_3d": 0.667,
+    "avg_delay_3d": 24.3,
+    "mood_prev_day": 0.0385,
+    "reminders_sent": 1.0
+   }
+  }
+ },
+ "mood": {
+  "accuracy": 0.689,
+  "macro_f1": 0.681,
+  "labels": [
+   "happy",
+   "lonely",
+   "neutral",
+   "tired",
+   "unwell"
+  ],
+  "confusion": [
+   [
+    51,
+    12,
+    0,
+    0,
+    2
+   ],
+   [
+    16,
+    35,
+    1,
+    8,
+    5
+   ],
+   [
+    0,
+    2,
+    59,
+    0,
+    4
+   ],
+   [
+    1,
+    20,
+    19,
+    25,
+    0
+   ],
+   [
+    0,
+    7,
+    0,
+    4,
+    54
+   ]
+  ],
+  "n_rows": 1625,
+  "n_test": 325
+ },
+ "anomaly": {
+  "cols": [
+   "reply_delay_min",
+   "messages",
+   "adherence_pct",
+   "mood"
+  ],
+  "detected_in_decline": 9,
+  "decline_days": 9,
+  "false_alarms_normal_days": 1,
+  "normal_days": 33
+ },
+ "trained_in_sec": 15.3
+}
